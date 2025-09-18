@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Find the total amount?<br><img width='40%' src='./question/6.png'>",
+    "options": ["$2", "$3", "$4", "$5"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Find the total amount?<br><img width='50%' src='./question/7.png'>",
+    "options": ["$5", "$10", "$15", "$20"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Find the total amount?<br><img width='40%' src='./question/8.png'>",
+    "options": ["$1", "$2", "$2.50", "$1.50"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Find the total amount?<br><img width='40%' src='./question/9.png'>",
+    "options": ["$8", "$9", "$10", "$15"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Find the total amount?<br><img width='40%' src='./question/10.png'>",
+    "options": ["$5", "$10", "$15", "$20"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q6",
+    "question": "$10 shared between 2 children. How much does each receive?<br><img width='40%' src='./question/11.png'>",
+    "options": ["$2", "$4", "$5", "$6"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "$1 shared between 2 children. How much does each receive?<br><img width='40%' src='./question/12.png'>",
+    "options": ["25¢", "50¢", "75¢", "$1"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "$20 shared between 2 children. How much does each receive?<br><img width='40%' src='./question/13.png'>",
+    "options": ["$5", "$10", "$15", "$2"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "$15 shared between 5 children. How much does each receive?<br><img width='40%' src='./question/14.png'>",
+    "options": ["$3", "$4", "$5", "$6"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "$18 shared between 3 children. How much does each receive?<br><img width='40%' src='./question/15.png'>",
+    "options": ["$3", "$6", "$9", "$12"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "$2 × 2 = ?",
+    "options": ["$2", "$3", "$4", "$5"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q12",
+    "question": "$5 × 3 = ?",
+    "options": ["$10", "$15", "$20", "$25"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "$10 ÷ 2 = ?",
+    "options": ["$2", "$4", "$5", "$6"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "$12 ÷ 4 = ?",
+    "options": ["$2", "$3", "$4", "$5"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "50¢ × 2 = ?",
+    "options": ["25¢", "$1", "$2", "$5"],
+    "correct": 1
+  }
+]
